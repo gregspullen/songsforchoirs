@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   // 🌍 Fetch live USD + EUR rates (base GBP)
   let rates = { USD: 1.28, EUR: 1.17 }; // fallback if fetch fails
   try {
-    const res = await fetch("https://api.exchangerate.host/latest?base=GBP&symbols=USD,EUR");
+    const res = await fetch("https://allratestoday.com/api/compat/exchangerate-host/latest?base=GBP&symbols=USD,EUR");
     const data = await res.json();
     rates = data?.rates || rates;
   } catch {
