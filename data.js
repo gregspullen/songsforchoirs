@@ -445,6 +445,37 @@ window.PIECES = {
   "hasScore": true,
   "price": 1.00
 },
+  "now-is-the-month-of-maying": {
+    "title": "Now is the Month of Maying",
+    "description": "Now is the Month of Maying - a 3 part adaptation of the original 5 part madrigal from Thomas Morley. View the score, listen, and download licensed copies from Songs for Choirs",
+    "fromComposer":
+      "Thomas Morley's much-loved Elizabethan madrigal in a lively three-part arrangement for unaccompanied SAB choir. Retaining the playful interplay and infectious fa-la-las of the original, this accessible setting makes an ideal addition to spring and summer concerts.",
+
+  "atAGlance": [
+      {
+          "label": "Voicing",
+          "value": "SAB"
+      },
+      {
+          "label": "Accompaniment",
+          "value": "a cappella"
+      },
+      {
+          "label": "Duration",
+          "value": "3'20"
+      },
+      {
+          "label": "Difficulty",
+          "value": "Moderate"
+      }
+  ],
+
+  "voicing": "SAB",
+  "accompaniment": "a cappella",
+  "categories": ["concert"],
+  "hasScore": true,
+  "price": 0.85
+},
     "the-ash-grove": {
     "title": "The Ash Grove",
     "description": "The Ash Grove - a light and flowing arrangement of the traditional folk song for SAB choir. accessible, and full of charm, it makes an ideal short concert item. View the score, listen, and download licensed copies from Songs for Choirs.",
@@ -470,7 +501,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "SAB",
   "accompaniment": "piano",
   "categories": ["concert"],
   "hasScore": true,
