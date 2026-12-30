@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <!-- Basic -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>Music for the Church Year | Songs for Choirs</title>
+
+  <meta name="description"
+      content="Download our free printable brochure of sacred choral music, with repertoire for Advent, Christmas, Easter and worship.">
+
+  <link rel="canonical"
+        href="https://songsforchoirs.com/brochure.html">
+
+  <!-- Appearance -->
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Songs for Choirs">
+  <meta property="og:title"
+        content="Music for the Church Year | Songs for Choirs">
+  <meta property="og:description"
+        content="Download our free printable brochure of sacred choral music, with repertoire for Advent, Christmas, Easter and worship.">
+  <meta property="og:url"
+        content="https://songsforchoirs.com/brochure.html">
+  <!-- <meta property="og:image" content="https://songsforchoirs.com/images/social-preview.png"> -->
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title"
+        content="Music for the Church Year | Songs for Choirs">
+  <meta name="twitter:description"
+        content="Download our free printable brochure of sacred choral music, with repertoire for Advent, Christmas, Easter and worship.">
+  <!-- <meta name="twitter:image" content="https://songsforchoirs.com/images/social-preview.png"> -->
+
+  <!-- Icons -->
+  <link rel="icon" href="images/favicon.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=14">
+
+  <!-- Analytics -->
+  <script defer
+          data-domain="songsforchoirs.com"
+          src="https://plausible.io/js/script.js"></script>
+
+  <!-- Page-specific styles -->
+  <style>
+    .about {
+      font-style: italic;
+      color: #444;
+      line-height: 1.8;
+    }
+
+    .about strong {
+      font-style: normal;
+      font-weight: 500;
+    }
+
+    /* Gentle breathing space under the About Us panel */
+    #people.panel {
+      margin-bottom: 5.55rem;
+      padding-bottom: 0;
+    }
+    .brochure-panel { text-align: center; }
+    .brochure-panel p { max-width: 42rem; margin-left: auto; margin-right: auto; line-height: 1.8; }
+    .brochure-panel h3 { margin-top: 2rem; }
+  </style>
+
+</head>
+
+<body class="contact">
+  <header class="site-header">
+  <h1 class="site-logo">
+  songs<span class="gold">for</span>choirs
+</h1>
+<p class="tagline">
+  <a href="https://www.youtube.com/@songsforchoirs" target="_blank" rel="noopener">
+    Watch us on YouTube
+  </a>
+</p>
+
+
+  <nav id="site-nav" class="site-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sacred.html">Sacred</a></li>
+      <li><a href="concert.html">Concert</a></li>
+      <li><a href="albums.html">Sets</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Patrons & Us</a></li>
+    </ul>
+  </nav>
+
+  <main class="wrap">
+    <section class="panel brochure-panel" aria-labelledby="brochure-heading">
+      <h2 id="brochure-heading">Music for the Church Year</h2>
+      <p>Help us spread the word. Our free printable brochure introduces our sacred choral repertoire. Please feel free to print and share it with churches, choir directors, organists and fellow singers.</p>
+      <p><strong><a href="images/songsforchoirs-brochure.pdf" download>Download our brochure (PDF)</a></strong></p>
+      <h3>Printing and folding</h3>
+      <p>Print both pages on a single sheet of A4 paper, in landscape orientation.<br>
+      Select double-sided printing, flip on the short edge and print at actual size (100%).<br>
+      With the inside facing upwards, fold the left-hand panel in to the marked guide on the right, then fold the right-hand panel over it.</p>
+      <p class="fineprint">No cutting required.</p>
+      <p class="fineprint"><a href="contact.html">Return to Patrons &amp; Us</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <small>© <span id="year">2026</span> <a href="https://www.songsforchoirs.com">www.songsforchoirs.com</a> — All rights reserved worldwide.</small>
+    </div>
+  </footer>
+ 
+  <script>
+    // Update footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Highlight current page & sticky nav shadow
+    (function () {
+      const nav = document.getElementById('site-nav');
+      const here = location.pathname.split('/').pop() || 'index.html';
+      [...nav.querySelectorAll('a')].forEach(a => {
+        const target = a.getAttribute('href').split('/').pop();
+        if (target === here) a.setAttribute('aria-current', 'page');
+      });
+      const onScroll = () => nav.classList.toggle('is-stuck', window.scrollY > 0);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
+</body>
+</html>
