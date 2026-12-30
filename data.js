@@ -462,7 +462,7 @@ window.PIECES = {
       },
       {
           "label": "Duration",
-          "value": "3'20"
+          "value": "3'"
       },
       {
           "label": "Difficulty",
