@@ -6,6 +6,23 @@ window.PIECES = {
   "price": 12.00,
   "link": "invite"
 },
+  "the-morley-collection": {
+    "title": "The Morley Collection",
+    "description": "Three spring songs by Thomas Morley arranged by Lyra Harker for SAB choir. Sing all three unaccompanied, with optional piano parts for the first two.",
+    "voicing": "SAB",
+    "accompaniment": "a cappella with optional piano on two pieces",
+    "categories": [
+      "albums"
+    ],
+    "type": "bundle",
+    "pieces": [
+      "it-was-a-lover-and-his-lass",
+      "april-is-in-my-mistress-face",
+      "now-is-the-month-of-maying"
+    ],
+    "hasScore": true,
+    "price": 2
+  },
   "songs-of-thanksgiving": {
   "title": "Songs of Thanksgiving",
   "description": "Songs of Thanksgiving - joyful and rhythmic choral settings for SATB choir, written in a similar styles. Energetic, engaging, and accessible. View the score, listen, and download licensed copies from Songs for Choirs.",    

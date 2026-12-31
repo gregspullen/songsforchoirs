@@ -1,0 +1,19 @@
+.cover .morley-jacket {
+  display:flex; flex-direction:column; align-items:center; justify-content:space-evenly;
+  width:100%; aspect-ratio:2/3; box-sizing:border-box; container-type:inline-size;
+  background:linear-gradient(125deg,#faf3df,#fffaf1 50%,#f5ead5);
+  border-radius:6px; color:#394832; font-family:Georgia,serif; text-align:center;
+  box-shadow:0 5px 15px #39291220; padding-block:3%;
+}
+.morley-jacket .morley-by {font-size:15px;font-size:5cqw;letter-spacing:.12em;text-transform:uppercase;color:#825321}
+.morley-title {font-size:39px;font-size:13cqw;line-height:.98;letter-spacing:-.035em}
+.morley-trio {display:flex;justify-content:center;align-items:center;width:100%;aspect-ratio:1.76;min-height:145px;position:relative}
+.cover .morley-trio img {width:34%;flex:none;height:auto;max-height:none;margin:0 -2%;box-shadow:0 2px 8px #35221542;border-radius:1px}
+.cover .morley-trio img:first-child {transform:rotate(-10deg)}
+.cover .morley-trio img:nth-child(2) {transform:translateY(-6%);z-index:1}
+.cover .morley-trio img:last-child {transform:rotate(10deg)}
+.morley-sub {font-size:18px;font-size:5.9cqw}
+.morley-arr {font-size:15px;font-size:5cqw;font-style:italic;color:#784437}
+.morley-logo {font-size:16px;font-size:5.4cqw;letter-spacing:-.04em;border-top:1px solid #ba9646;padding-top:2%}
+.morley-logo i {color:#986923}
+.cover .morley-link {width:100%;display:block;text-decoration:none}
