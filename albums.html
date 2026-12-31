@@ -48,7 +48,6 @@
   <!-- Analytics -->
   <script defer data-domain="songsforchoirs.com" src="https://plausible.io/js/script.js"></script>
 
-  <link rel="stylesheet" href="morley-cover.css">
 </head>
 
 <body>
@@ -106,23 +105,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!piece.categories || !piece.categories.includes("albums")) return;
 
-    if (slug === "the-morley-collection") {
-      container.innerHTML += `
-        <figure class="cover">
-          <a href="set-the-morley-collection.html" class="cover-link morley-link" aria-label="The Morley Collection for SAB choir">
-            <div class="morley-jacket">
-  <span class="morley-by">Thomas Morley</span>
-  <span class="morley-title">The Morley<br>Collection</span>
-  <span class="morley-trio"><img src="images/Cover_png/it-was-a-lover-and-his-lass.png" alt=""><img src="images/Cover_png/april-is-in-my-mistress-face.png" alt=""><img src="images/Cover_png/now-is-the-month-of-maying.png" alt=""></span>
-  <span class="morley-sub">Three songs for SAB choir</span>
-  <span class="morley-arr">arr. Lyra Harker</span>
-  <span class="morley-logo">songs<i>for</i>choirs</span>
-</div>
-            <span class="hover-tag">Preview • Listen • Buy</span>
-          </a>
-        </figure>`;
-      return;
-    }
     container.innerHTML += `
       <figure class="cover">
         <a href="${piece.type === 'bundle' ? `set-${slug}.html` : `opus-${slug}.html`}" class="cover-link">
