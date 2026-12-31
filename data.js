@@ -445,6 +445,36 @@ window.PIECES = {
   "hasScore": true,
   "price": 1.00
 },
+  "april-is-in-my-mistress-face": {
+    "title": "April is in my Mistress' Face",
+    "description": "Thomas Morley's Elizabethan madrigal arranged by Lyra Harker for SAB choir with optional piano. Preview the score and listen to the arrangement.",
+    "fromComposer": "April in her face, July in her eyes, September in her bosom… and then we discover what’s in her heart. For a little mischief, try giving ‘a cold December’ an absolutely deadpan delivery. Listen out for the little change of heart in the very last chord.",
+    "atAGlance": [
+      {
+        "label": "Voicing",
+        "value": "SAB"
+      },
+      {
+        "label": "Accompaniment",
+        "value": "Piano (optional)"
+      },
+      {
+        "label": "Duration",
+        "value": "2'38"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate"
+      }
+    ],
+    "voicing": "SAB",
+    "accompaniment": "piano",
+    "categories": [
+      "concert"
+    ],
+    "hasScore": true,
+    "price": 0.85
+  },
   "now-is-the-month-of-maying": {
     "title": "Now is the Month of Maying",
     "description": "Now is the Month of Maying - a 3 part adaptation of the original 5 part madrigal from Thomas Morley. View the score, listen, and download licensed copies from Songs for Choirs",
