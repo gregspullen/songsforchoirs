@@ -61,6 +61,24 @@ if (eurSpan && usdSpan) {
     metaDesc.setAttribute("content", piece.description);
   }
 
+  // Keep the contents in sync with data.js and the generated set template.
+  const container = document.getElementById("set-links");
+  if (container && piece.pieces) {
+    container.replaceChildren();
+    const heading = document.createElement("div");
+    heading.className = "set-heading";
+    heading.textContent = "Contents";
+    container.appendChild(heading);
+    for (const key of piece.pieces) {
+      const item = document.createElement("div");
+      const link = document.createElement("a");
+      link.href = "opus-" + key + ".html";
+      link.textContent = PIECES[key].title;
+      item.appendChild(link);
+      container.appendChild(item);
+    }
+  }
+
   // Price display
   const priceDisplayBtn = document.getElementById("priceDisplayBtn");
   if (priceDisplayBtn) {
@@ -175,7 +193,8 @@ window.location.href = `orderform.html?title=${encodeURIComponent(piece.title)}&
   <!-- Analytics -->
   <script defer data-domain="songsforchoirs.com" src="https://plausible.io/js/script.js"></script>
   <style>
-    .set-page .set-links {text-align:center;max-width:19rem}
+    .set-page .cover img {width:100%;height:auto;aspect-ratio:2/3}
+    .set-page .opus-left, .set-page .set-links {text-align:center;max-width:19rem}
     .set-page .set-links a {color:#74551a;text-decoration:underline;text-underline-offset:3px}
     .set-page .set-links div {margin-bottom:.65rem}
     .set-page .set-heading {font-size:1.35rem}
@@ -215,19 +234,20 @@ window.location.href = `orderform.html?title=${encodeURIComponent(piece.title)}&
       <div class="score-grid single-opus">
         
         <div class="opus-left">
-          <div id="set-links" class="set-links">
             <div class="set-heading">Three songs for SAB choir</div>
             <p>Thomas Morley · arr. Lyra Harker</p>
+            <p>Sing all three unaccompanied. The first two include optional piano parts.</p>
+            <p>Choose a title to hear the music and preview the score.</p>
+          <div id="set-links" class="set-links">
+            <div class="set-heading">Contents</div>
             <div><a href="opus-it-was-a-lover-and-his-lass.html">It Was a Lover and His Lass</a></div>
             <div><a href="opus-april-is-in-my-mistress-face.html">April is in my Mistress’ Face</a></div>
             <div><a href="opus-now-is-the-month-of-maying.html">Now is the Month of Maying</a></div>
-            <p>Sing all three unaccompanied. The first two include optional piano parts.</p>
-            <p>Choose a title to hear the music and preview the score.</p>
           </div>
         </div>
         
         <figure class="cover">
-          <img src="/images/Cover_png/the-morley-collection.png" width="1024" height="1536" style="width:100%;height:auto" alt="The Morley Collection — Three spring songs for SAB choir, arranged by Lyra Harker">
+          <img id="opus-preview-page" src="/images/Cover_png/the-morley-collection.png" width="1024" height="1536" style="width:100%;height:auto" alt="The Morley Collection — Three spring songs for SAB choir, arranged by Lyra Harker">
         </figure>
 
         <div class="opus-right">
