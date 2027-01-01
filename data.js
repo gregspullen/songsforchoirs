@@ -6,6 +6,23 @@ window.PIECES = {
   "price": 12.00,
   "link": "invite"
 },
+  "the-morley-collection": {
+    "title": "The Morley Collection",
+    "description": "Three spring songs by Thomas Morley arranged by Lyra Harker for SAB choir. Sing all three unaccompanied, with optional piano parts for the first two.",
+    "voicing": "SAB",
+    "accompaniment": "a cappella with optional piano on two pieces",
+    "categories": [
+      "albums"
+    ],
+    "type": "bundle",
+    "pieces": [
+      "it-was-a-lover-and-his-lass",
+      "april-is-in-my-mistress-face",
+      "now-is-the-month-of-maying"
+    ],
+    "hasScore": true,
+    "price": 2
+  },
   "songs-of-thanksgiving": {
   "title": "Songs of Thanksgiving",
   "description": "Songs of Thanksgiving - joyful and rhythmic choral settings for SATB choir, written in a similar styles. Energetic, engaging, and accessible. View the score, listen, and download licensed copies from Songs for Choirs.",    
@@ -131,7 +148,7 @@ window.PIECES = {
  },
    "hallelujah": {
   "title": "Hallelujah!",
-  "description": "Hallelulia! - Two simplified choral settings for SATB or SAB choir. Fresh, characterful, and accessible. View the score, listen, and download licensed copies from Songs for Choirs.",
+  "description": "Hallelujah! - Two simplified choral settings for SATB or SAB choir. Fresh, characterful, and accessible. View the score, listen, and download licensed copies from Songs for Choirs.",
 
   "fromComposer":
       "These abridged arrangements of Handel’s Hallelujah Chorus have been transposed for comfortable vocal ranges. SATB and SAB versions are included. The piano accompaniment reflects Handel’s original orchestration. The demo features an a cappella SATB performance.",
@@ -315,7 +332,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "SSSAAA",
   "accompaniment": "a cappella",
   "categories": ["sacred"],
   "hasScore": true,
@@ -445,6 +462,36 @@ window.PIECES = {
   "hasScore": true,
   "price": 1.00
 },
+  "april-is-in-my-mistress-face": {
+    "title": "April is in my Mistress' Face",
+    "description": "Thomas Morley's Elizabethan madrigal arranged by Lyra Harker for SAB choir with optional piano. Preview the score and listen to the arrangement.",
+    "fromComposer": "April in her face, July in her eyes, September in her bosom… and then we discover what’s in her heart. For a little mischief, try giving ‘a cold December’ an absolutely deadpan delivery. Listen out for the little change of heart in the very last chord.",
+    "atAGlance": [
+      {
+        "label": "Voicing",
+        "value": "SAB"
+      },
+      {
+        "label": "Accompaniment",
+        "value": "Piano (optional)"
+      },
+      {
+        "label": "Duration",
+        "value": "2'38"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate"
+      }
+    ],
+    "voicing": "SAB",
+    "accompaniment": "piano",
+    "categories": [
+      "concert"
+    ],
+    "hasScore": true,
+    "price": 0.85
+  },
   "now-is-the-month-of-maying": {
     "title": "Now is the Month of Maying",
     "description": "Now is the Month of Maying - a 3 part adaptation of the original 5 part madrigal from Thomas Morley. View the score, listen, and download licensed copies from Songs for Choirs",
@@ -478,7 +525,7 @@ window.PIECES = {
 },
     "the-ash-grove": {
     "title": "The Ash Grove",
-    "description": "The Ash Grove - a light and flowing arrangement of the traditional folk song for SAB choir. accessible, and full of charm, it makes an ideal short concert item. View the score, listen, and download licensed copies from Songs for Choirs.",
+    "description": "The Ash Grove is a lyrical Welsh folk song arranged for SAB choir with optional piano. Two verses and flowing vocal lines make it a short, gentle concert piece.",
     "fromComposer":
       "This is my version of a lovely lyrical Welsh melody. The lines flow quite naturally and are a pleasure to sing. Should you wish to extend the piece, there are more than two verses, but I decided to omit the tragic ones so as to focus on the beautiful harmony.",
 
@@ -540,7 +587,7 @@ window.PIECES = {
 },
   "apple-wassail": {
     "title": "Apple Wassail",
-    "description": "Apple Wassail - an accessible, light and flowing arrangement of the traditional folk song for SAB choir. accessible, and full of charm, it makes an ideal short concert item. View the score, listen, and download licensed copies from Songs for Choirs.",
+    "description": "Apple Wassail brings a traditional English orchard song to SAB choirs. Unison verses frame a simple canon, with optional piano support for singers new to part singing.",
     "fromComposer":
       "Wassail a local orchard with this arrangement of a traditional English song. The first and last verses may be sung in unison, with a verse of canon in between, making it quick to learn and an excellent introduction to part singing for a less experienced choir. Please no scrumping without permission.",
 
@@ -563,7 +610,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "SAB",
   "accompaniment": "piano",
   "categories": ["concert"],
   "hasScore": true,
@@ -571,7 +618,7 @@ window.PIECES = {
 },
     "lavenders-blue": {
     "title": "Lavender's Blue",
-    "description": "Lavenders Blue - a light and humorous arrangement of the traditional folk song for SATB choir. Fun, accessible, and full of charm, it makes an ideal short concert item. View the score, listen, and download licensed copies from Songs for Choirs.",
+    "description": "Lavender's Blue - a light and humorous arrangement of the traditional folk song for SATB choir. Fun, accessible, and full of charm, it makes an ideal short concert item. View the score, listen, and download licensed copies from Songs for Choirs.",
     "fromComposer":
       "A light-hearted and witty arrangement of a traditional English folk song. This works well as an a cappella arrangement, although the modulation requires careful pitching, so the optional piano part is included for less experienced choirs. Enjoy the <i>Tra la</i> moment!",
 
@@ -656,8 +703,8 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
-  "accompaniment": "piano",
+  "voicing": "Mixed voices",
+  "accompaniment": "a cappella",
   "categories": ["concert"],
   "hasScore": true,
   "price": 0.50
@@ -788,7 +835,7 @@ window.PIECES = {
 },
     "if-i-was-that-donkey": {
     "title": "If I was that Donkey",
-    "description": "If I was that Donkey - a tender and expressive lullaby in a contemporary pop ballad style, perfect for Nativity performances. Warm, gentle, and accessible for SATB choir. View the score, listen, and download licensed copies from Songs for Choirs.",
+    "description": "If I was that Donkey is a gentle Nativity lullaby for solo voice or unison choir with piano. A donkey reflects on the life that lies ahead of the infant Jesus.",
     "fromComposer":
       "A contemplative donkey meditates on the mysteries of Jesus's life, his purpose and the suffering that lies ahead. As he considers past events, he unwittingly reveals profound truths. A gentle, reflective lullaby for a junior choir, which may also be performed as a solo in a Nativity play.",
 
@@ -811,7 +858,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "solo or unison",
   "accompaniment": "piano",
   "categories": ["sacred"],
   "hasScore": true,
@@ -819,8 +866,8 @@ window.PIECES = {
 },
     "it-was-a-lover-and-his-lass": {
     "title": "Lover and his Lass",
-    "metaTitle": "Lover and his Lass - Anthem for SATB choir with piano accompaniment | Songs for Choirs",
-    "description": "Lover and his Lass - a light and characterful madrigal setting of Thomas Morley’s lute song for three-part a cappella choir. Engaging, accessible, and full of Renaissance charm. View the score, listen, and download licensed copies from Songs for Choirs.",
+    "metaTitle": "It Was a Lover and His Lass for SAB Choir with Optional Piano | Songs for Choirs",
+    "description": "It Was a Lover and His Lass turns Thomas Morley’s playful lute song into a three-part madrigal for SAB choir. Sing it unaccompanied or with the optional piano part.",
     "fromComposer":
       "Thomas Morley neglected to arrange his beautiful lute song as a three-part madrigal, so we did it for him. This is enormous fun to sing, and it's easy to get carried away by the raunchy 'ding-a-dings' and the bouncy 'in springs'!",
 
@@ -843,7 +890,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "SAB",
   "accompaniment": "piano",
   "categories": ["concert"],
   "hasScore": true,
@@ -919,7 +966,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "cello and piano",
   "accompaniment": "piano",
   "categories": ["concert"],
   "hasScore": true,
@@ -950,7 +997,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "cello and piano",
   "accompaniment": "piano",
   "categories": ["concert"],
   "hasScore": true,
@@ -981,7 +1028,7 @@ window.PIECES = {
       }
   ],
 
-  "voicing": "SATB",
+  "voicing": "cello and piano",
   "accompaniment": "piano",
   "categories": ["concert"],
   "hasScore": true,
